@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Privacy policy for Taxi Jam</title>
-    <meta name="description" content="What the game Taxi Jam saves, what Google receives for the ads, and what you can decide." />
+    <meta name="description" content="What the game Taxi Jam saves, what Google receives for the ads, what reminders need, and what you can decide." />
     <meta name="theme-color" content="#81c76d" />
     <link rel="icon" type="image/png" href="images/icon-64.png" />
     <link rel="apple-touch-icon" href="images/icon-180.png" />
@@ -25,6 +25,7 @@
           <li>Your progress is saved on your phone. I cannot see it.</li>
           <li>The game loads new levels from this website. It sends nothing about you or your progress for that, but the website sees the IP address of your phone.</li>
           <li>The game shows ads from Google. For this, Google receives data about your phone and about how you use the game. Your choices are listed below.</li>
+          <li>The game can remind you to play, but only if you say yes. For this, a server saves when you played last. The bell in the game switches it off.</li>
         </ul>
       </section>
 
@@ -40,7 +41,8 @@
         <h2>What stays on your phone</h2>
         <p>
           The game saves your level, your stars, the newest levels and whether the music and the sounds are on. It saves this only on
-          your phone. If your phone makes backups, for example to iCloud or to your Google account, this can be part of them.
+          your phone. Your answer about reminders is saved there too. If your phone makes backups, for example to iCloud or to your
+          Google account, this can be part of them.
         </p>
       </section>
 
@@ -54,6 +56,37 @@
         <p>
           I use this to bring you new levels and to repair old ones without an update of the game. That is my legitimate interest
           (Article 6(1)(f) of the GDPR). Without internet the game simply uses the levels it already has.
+        </p>
+      </section>
+
+      <section>
+        <h2>What my server receives for reminders</h2>
+        <p>
+          The game can remind you to play and tell you about new levels. It only does this if you say yes. Then the game sends this data
+          to my server when you play:
+        </p>
+        <dl>
+          <div>
+            <dt>Address for messages</dt>
+            <dd>
+              A random code for the game on your phone, made by Apple or Google. Messages find your phone with it. It does not contain your
+              name or phone number. On Android, Google also makes an ID for the game on your phone for this.
+            </dd>
+          </div>
+          <div>
+            <dt>Time zone</dt>
+            <dd>So that a reminder does not wake you up at night.</dd>
+          </div>
+          <div>
+            <dt>Last visit</dt>
+            <dd>When you played last, and which reminder you got since then.</dd>
+          </div>
+        </dl>
+        <p>The server does not know your name, your level or your stars. I use this data only to send you reminders and news about the game.</p>
+        <p>
+          The server runs at Google Firebase, in Belgium. The messages travel through Expo, a service of 650 Industries, Inc. in the USA,
+          and then through Apple or Google to your phone. These companies receive the address and the text of the message, so that they can
+          deliver it.
         </p>
       </section>
 
@@ -112,18 +145,29 @@
         <p>
           When the game loads new levels, GitHub receives the IP address of your phone. GitHub, Inc. is at 88 Colin P. Kelly Jr. Street,
           San Francisco, California 94107, USA, and its company in Europe is GitHub B.V., Prins Bernhardplein 200, Amsterdam, the
-          Netherlands. The game gives your data to nobody else.
+          Netherlands.
         </p>
         <p>
-          Some of the data is processed in the USA. Google LLC and GitHub, Inc. take part in the EU-U.S. Data Privacy Framework. Google
-          also uses the standard contracts of the European Commission where they are needed. Both protect the data under their own
-          privacy policies, at least as well as this policy asks for: <a href="https://policies.google.com/privacy">Google</a> and
-          <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a>.
+          The data for reminders goes to Google, to Expo and, for an iPhone, to Apple, as described above. The game gives your data to
+          nobody else.
+        </p>
+        <p>
+          Some of the data is processed in the USA. Google LLC, GitHub, Inc. and Expo take part in the EU-U.S. Data Privacy Framework.
+          Google and Expo also use the standard contracts of the European Commission where they are needed. All three protect the data
+          under their own privacy policies, at least as well as this policy asks for:
+          <a href="https://policies.google.com/privacy">Google</a>,
+          <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a> and
+          <a href="https://expo.dev/privacy">Expo</a>.
         </p>
       </section>
 
       <section>
         <h2>Your choices</h2>
+        <p>
+          <strong>Reminders</strong> come only after your permission, which is the legal basis for them (Article 6(1)(a) of the GDPR).
+          You can take it back at any time: press the bell at the top of the game. The server then deletes the data about your phone. If
+          you have no internet at that moment, this happens the next time you open the game with internet.
+        </p>
         <p>
           <strong>In the European Economic Area, the United Kingdom and Switzerland</strong>, the game asks for your permission before
           the first ad. This permission is the legal basis for using your data (Article 6(1)(a) of the GDPR). If you say no, the game
@@ -146,6 +190,12 @@
         <h2>How long data is kept</h2>
         <p>What the game saves on your phone stays there until you delete the game.</p>
         <p>
+          My server deletes the data for reminders when you switch them off, when a message can no longer reach your phone, and at the
+          latest when you have not opened the game for 12 months. The log of the server keeps IP addresses for 30 days, for security. On
+          Android, Google keeps its own ID for the game on your phone longer, as it explains on
+          <a href="https://firebase.google.com/support/privacy">its page about privacy at Firebase</a>.
+        </p>
+        <p>
           In its records about ads, Google removes a part of the IP address after 9 months and the cookie information after 18 months.
           Google explains this here: <a href="https://policies.google.com/technologies/retention">How Google retains data we collect</a>.
         </p>
@@ -161,8 +211,9 @@
           which does not change what was allowed before. Many other places give you similar rights.
         </p>
         <p>
-          Write to me and I will help you. I have no data about players myself, so for the data at Google or GitHub you can also ask
-          these companies directly. If you are not happy with the answer, you can complain to the
+          Write to me and I will help you. My server knows only the address for messages and not who you are, so I cannot find your data by
+          your name. The bell in the game deletes it at once. For the data at Google, GitHub or Expo you can also ask these companies
+          directly. If you are not happy with the answer, you can complain to the
           data protection authority in your country.
         </p>
       </section>
